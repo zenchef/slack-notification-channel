@@ -7,3 +7,11 @@ Pull requests without a descriptive title, thorough description, or tests will b
 
 In addition, please describe the benefit to end users; the reasons it does not break any existing features; how it makes building web applications easier, etc.
 -->
+
+## Security
+
+- [ ] New or changed routes: auth middleware or explicit `public` + reason
+- [ ] Request ids are loaded scoped to the caller's restaurant/owner
+- [ ] Outbound calls: path params encoded, host allowlisted
+- [ ] No secret or personal data in responses or logs; no raw HTML sink
+- [ ] N/A: no route, auth, outbound call or rendering change
