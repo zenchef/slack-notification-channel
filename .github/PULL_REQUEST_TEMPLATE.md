@@ -14,4 +14,4 @@ In addition, please describe the benefit to end users; the reasons it does not b
 - [ ] Request ids are loaded scoped to the caller's restaurant/owner
 - [ ] Outbound calls: path params encoded, host allowlisted
 - [ ] No secret or personal data in responses or logs; no raw HTML sink
-- [ ] N/A: no route, auth, outbound call or rendering change
+- [ ] N/A: no route, auth, data access, response/log, outbound call or rendering change
